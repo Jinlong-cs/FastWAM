@@ -40,6 +40,11 @@ dependencies = [
   "wandb==0.23.1",
 ]
 
+[project.optional-dependencies]
+export = [
+  "onnx==1.17.0",
+]
+
 [tool.setuptools.package-dir]
 "" = "src"
 
